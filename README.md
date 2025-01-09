@@ -10,3 +10,4 @@
 
 1. Welcome Screen
 2. Login & Signup Screen
+3. Custom Bottom Tab Navigator
