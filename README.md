@@ -4,6 +4,9 @@
 
 ![1](/1.png)
 
+![2](/2.png)
+
 ## Timestamps
 
 1. Welcome Screen
+2. Login & Signup Screen

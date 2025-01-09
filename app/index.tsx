@@ -1,12 +1,11 @@
 import { Colors } from '@/constants/Colors'
-import { Ionicons } from '@expo/vector-icons'
 import { LinearGradient } from 'expo-linear-gradient'
 import { Link, Stack } from 'expo-router'
 import React from 'react'
 import { ImageBackground, StyleSheet, Text, TouchableOpacity, View } from 'react-native'
 
-import GoogleLogo from '@/assets/images/google-logo.svg'
-import Animated, { FadeInDown, FadeInRight } from 'react-native-reanimated'
+import SocialLoginButton from '@/components/SocialLoginButton'
+import Animated, { FadeInRight } from 'react-native-reanimated'
 
 type Props = {}
 
@@ -30,33 +29,7 @@ const WelcomeScreen = (props: Props) => {
               <Animated.Text style={styles.description} entering={FadeInRight.delay(500).duration(300).springify()}>
                 Best Store Shopping All Your Needs
               </Animated.Text>
-              <View style={styles.socialLoginWrapper}>
-                <Animated.View entering={FadeInDown.delay(300).duration(500)}>
-                  <Link href="/signup" asChild>
-                    <TouchableOpacity style={styles.button}>
-                      <Ionicons name="mail-outline" size={20} color={Colors.black} />
-                      <Text style={styles.buttonText}>Continue With Email</Text>
-                    </TouchableOpacity>
-                  </Link>
-                </Animated.View>
-              </View>
-              <View style={styles.socialLoginWrapper}>
-                <Animated.View entering={FadeInDown.delay(700).duration(500)}>
-                  <TouchableOpacity style={styles.button}>
-                    {/* <Ionicons name="logo-google" size={20} color={Colors.black} /> */}
-                    <GoogleLogo height={20} width={20} />
-                    <Text style={styles.buttonText}>Continue With Goolge</Text>
-                  </TouchableOpacity>
-                </Animated.View>
-              </View>
-              <View style={styles.socialLoginWrapper}>
-                <Animated.View entering={FadeInDown.delay(1100).duration(700)}>
-                  <TouchableOpacity style={styles.button}>
-                    <Ionicons name="logo-apple" size={20} color={Colors.black} />
-                    <Text style={styles.buttonText}>Continue With Apple</Text>
-                  </TouchableOpacity>
-                </Animated.View>
-              </View>
+              <SocialLoginButton emailHref="/signup" />
               <View style={styles.accountWrapper}>
                 <Text style={styles.loginText}>Already have an account ? </Text>
                 <Link href="/signin" asChild>
@@ -109,32 +82,8 @@ const styles = StyleSheet.create({
     lineHeight: 30,
     marginBottom: 20,
   },
-  socialLoginWrapper: {
-    alignSelf: 'stretch',
-  },
-  button: {
-    flexDirection: 'row',
-    padding: 10,
-    borderColor: Colors.gray,
-    borderWidth: StyleSheet.hairlineWidth,
-    borderRadius: 25,
-    marginBottom: 15,
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: 5,
-  },
-  buttonText: {
-    fontSize: 14,
-    fontWeight: '600',
-    color: Colors.black,
-  },
-  accountWrapper: {
-    marginTop: 30,
-    flexDirection: 'row',
-    alignContent: 'center',
-    justifyContent: 'center',
-  },
   loginText: {
+    marginBottom: 30,
     fontSize: 14,
     color: Colors.black,
     lineHeight: 24,
@@ -143,5 +92,11 @@ const styles = StyleSheet.create({
     color: Colors.primary,
     fontWeight: '600',
     lineHeight: 24,
+  },
+  accountWrapper: {
+    marginTop: 30,
+    flexDirection: 'row',
+    alignContent: 'center',
+    justifyContent: 'center',
   },
 })
