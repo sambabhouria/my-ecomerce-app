@@ -14,6 +14,7 @@ export const Colors = {
   white: '#fff',
   background: '#F4F4F4',
   highlight: '#F4CE14',
+  extralightGray: '#e4e4e4',
   light: {
     text: '#11181C',
     background: '#fff',

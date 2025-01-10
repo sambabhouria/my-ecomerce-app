@@ -24,13 +24,15 @@ const ProductList = ({ products, flatlist = true }: Props) => {
           columnWrapperStyle={{ justifyContent: 'space-between', marginBottom: 20 }}
           numColumns={2}
           keyExtractor={(item) => item.id.toString()}
-          renderItem={({ item, index }) => <ProductItem item={item} key={index} index={index} />}
+          renderItem={({ item, index }) => (
+            <ProductItem item={item} key={index} index={index} productType="regular" />
+          )}
         />
       ) : (
         <View style={styles.itemsWrapper}>
           {products.map((item, index) => (
-            <View style={styles.productWrapper}>
-              <ProductItem item={item} key={index} index={index} />
+            <View key={index} style={styles.productWrapper}>
+              <ProductItem item={item} key={index} index={index} productType="regular" />
             </View>
           ))}
         </View>

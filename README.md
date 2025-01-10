@@ -13,3 +13,4 @@
 2. Login & Signup Screen
 3. Custom Bottom Tab Navigator
 4. Home Screen
+5. Product Details Screen
