@@ -6,6 +6,12 @@
 ![2](/2.png)
 ![3](/3.png)
 ![4](/4.png)
+![5](/5.png)
+![6](/6.png)
+![7](/7.png)
+![8](/8.png)
+![9](/9.png)
+![10](/10.png)
 
 ## Timestamps
 
@@ -14,3 +20,4 @@
 3. Custom Bottom Tab Navigator
 4. Home Screen
 5. Product Details Screen
+6. Explore Screen

@@ -15,7 +15,7 @@ import {
 } from 'react-native'
 
 import { useHeaderHeight } from '@react-navigation/elements'
-import Animated, { FadeInDown, SlideInDown } from 'react-native-reanimated'
+import Animated, { FadeInDown } from 'react-native-reanimated'
 
 type Props = {}
 
@@ -164,7 +164,8 @@ const ProductDeatails = (props: Props) => {
           </View>
         )}
       </ScrollView>
-      <Animated.View style={styles.buttonWrapper} entering={SlideInDown.delay(500).duration(500)}>
+      {/* { entering={SlideInDown.delay(500).duration(500)}} */}
+      <Animated.View style={styles.buttonWrapper} entering={FadeInDown.delay(500).duration(500)}>
         <TouchableOpacity
           style={[
             styles.button,
