@@ -21,3 +21,4 @@
 4. Home Screen
 5. Product Details Screen
 6. Explore Screen
+7. Notifications Screen
