@@ -12,6 +12,8 @@
 ![8](/8.png)
 ![9](/9.png)
 ![10](/10.png)
+![11](/11.png)
+![12](/12.png)
 
 ## Timestamps
 
@@ -22,3 +24,4 @@
 5. Product Details Screen
 6. Explore Screen
 7. Notifications Screen
+8. Cart Screen
