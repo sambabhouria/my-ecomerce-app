@@ -1,5 +1,7 @@
 # Complete eCommerce App UI in React Native | React Native Project 👋
 
+In this tutorial, you'll learn how to create a complete e-commerce app UI with a welcome screen, login/signup screen, home screen, product details screen, shopping cart, explore, notifications, and profile screen UI of an e-commerce app. This is the complete app UI which you can use to build your own e-commerce app.
+
 ## Screen
 
 ![1](/1.png)
