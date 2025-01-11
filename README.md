@@ -25,3 +25,4 @@
 6. Explore Screen
 7. Notifications Screen
 8. Cart Screen
+9. Profile Screen

@@ -14,6 +14,7 @@ type Props = {}
 const NotificationsScreen = (props: Props) => {
   const [isLoading, setIsLoading] = useState(true)
   const [notifications, setNotifications] = useState<NotificationType[]>([])
+  const headerHight = useHeaderHeight()
 
   const getNotifications = async () => {
     const URL = `http://localhost:8000/notifications`
@@ -26,7 +27,6 @@ const NotificationsScreen = (props: Props) => {
     getNotifications()
   }, [])
 
-  const headerHight = useHeaderHeight()
   return (
     <>
       <Stack.Screen options={{ headerShown: true, headerTransparent: true }} />
